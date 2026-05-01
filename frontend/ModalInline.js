@@ -7,7 +7,6 @@ export default function ModalInline({ visible, setVisible }) {
       visible={visible}
       transparent={true}
       animationType="fade"
-      onRequestClose={() => setVisible(false)}
     >
       <View style={{ 
         flex: 1, 
@@ -21,7 +20,7 @@ export default function ModalInline({ visible, setVisible }) {
           backgroundColor: 'black' 
         }}>
           
-          <Text style={{color:'white'}}>This is a modal</Text>
+          <Text style={{ color: 'white' }}>This is a modal</Text>
 
           <Button 
             title="Close" 

@@ -52,41 +52,41 @@ import FormikModal from './frontend/FormikModal';
 
 
 //modal with global styling
-// export default function App() {
-//   const [visible, setVisible] = useState(false);
+export default function App() {
+  const [visible, setVisible] = useState(false);
 
-//   return (
-//     <View style={styles.container}>
+  return (
+    <View style={styles.container}>
 
-//       {/* Background Content */}
-//       <Text style={styles.text}>This is your main screen content</Text>
-//       <Text style={styles.text}>It will be covered when modal opens</Text>
+      {/* Background Content */}
+      <Text style={styles.text}>This is your main screen content</Text>
+      <Text style={styles.text}>It will be covered when modal opens</Text>
 
-//       <Button 
-//         title="Open Modal" 
-//         onPress={() => setVisible(true)} 
-//       />
+      <Button 
+        title="Open Modal" 
+        onPress={() => setVisible(true)} 
+      />
 
-//       {/* Modal */}
-//       <Modal3 
-//         visible={visible} 
-//         setVisible={setVisible} 
-//       />
+      {/* Modal */}
+      <Modal3 
+        visible={visible} 
+        setVisible={setVisible} 
+      />
 
-//     </View>
-//   );
-// }
+    </View>
+  );
+}
 
-// const styles = StyleSheet.create({
-//   container: {
-//     flex: 1,
-//     justifyContent: 'center',
-//     alignItems: 'center',
-//   },
-//   text: {
-//     marginBottom: 10,
-//   },
-// });
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  text: {
+    marginBottom: 10,
+  },
+});
 
 
 
@@ -107,19 +107,19 @@ import FormikModal from './frontend/FormikModal';
 
 
 // formik destructuring
-export default function App() {
-  return (
-    <View style={{ flex: 1, justifyContent: 'center' }}>
+// export default function App() {
+//   return (
+//     <View style={{ flex: 1, justifyContent: 'center' }}>
       
-      <FormikDestructuring
-        onSubmitData={(data) => {
-          console.log("Submitted Data:", data);
-        }} 
-      />
+//       <FormikDestructuring
+//         onSubmitData={(data) => {
+//           console.log("Submitted Data:", data);
+//         }} 
+//       />
 
-    </View>
-  );
-}
+//     </View>
+//   );
+// }
 
 
 

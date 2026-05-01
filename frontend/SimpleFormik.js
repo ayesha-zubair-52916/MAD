@@ -1,42 +1,40 @@
-import React from 'react';
-import { View, Text, TextInput, Button } from 'react-native';
-import { Formik } from 'formik';
+import React from "react";
+import { View, Text, TextInput, Button } from "react-native";
+import { Formik } from "formik";
 
-export default function SimpleFormik({ onSubmitData }) {
+export default function SimpleFormik(props) {
 
   return (
     <Formik
-      initialValues={{ name: '', email: '' }}
+      initialValues={{ name: "", email: "" }}
       onSubmit={(values) => {
-        if (onSubmitData) {
-          onSubmitData(values); // send data to parent (App.js)
-        } else {
-          console.log(values); // default behavior
-        }
+       
+          console.log(values);
+        
       }}
     >
-      {({ handleChange, handleBlur, handleSubmit, values }) => (
+      {(formikProps) => (
         <View style={{ padding: 20 }}>
 
           <Text>Name</Text>
           <TextInput
             placeholder="Enter name"
-            onChangeText={handleChange('name')}
-            onBlur={handleBlur('name')}
-            value={values.name}
+            onChangeText={formikProps.handleChange("name")}
+            onBlur={formikProps.handleBlur("name")}
+            value={formikProps.values.name}
             style={{ borderWidth: 1, marginBottom: 10 }}
           />
 
           <Text>Email</Text>
           <TextInput
             placeholder="Enter email"
-            onChangeText={handleChange('email')}
-            onBlur={handleBlur('email')}
-            value={values.email}
+            onChangeText={formikProps.handleChange("email")}
+            onBlur={formikProps.handleBlur("email")}
+            value={formikProps.values.email}
             style={{ borderWidth: 1, marginBottom: 10 }}
           />
 
-          <Button title="Submit" onPress={handleSubmit} />
+          <Button title="Submit" onPress={formikProps.handleSubmit} />
 
         </View>
       )}

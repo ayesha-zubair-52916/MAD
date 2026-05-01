@@ -9,7 +9,6 @@ export default function FormikModal({ visible, setVisible }) {
       visible={visible}
       transparent={true}
       animationType="fade"
-      onRequestClose={() => setVisible(false)}
     >
       <View style={{
         flex: 1,

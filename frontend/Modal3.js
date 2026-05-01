@@ -7,7 +7,6 @@ export default function Modal3({ visible, setVisible }) {
       visible={visible}
       transparent={true}
       animationType="fade"
-      onRequestClose={() => setVisible(false)}
     >
       {/* Overlay */}
       <View style={styles.overlay}>

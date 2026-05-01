@@ -6,9 +6,8 @@ export default function SimpleModal({ visible, setVisible }) {
     <Modal 
       visible={visible} 
       animationType="slide"
-      onRequestClose={() => setVisible(false)}
     >
-      <View style={{ flex: 1, justifyContent: 'center' }}>
+      <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
         
         <Text>This is a Modal</Text>
 
